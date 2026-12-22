@@ -1,0 +1,1 @@
+# Prediction-of-sales-using-simple-linear-regression
